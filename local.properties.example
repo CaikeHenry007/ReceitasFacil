@@ -1,0 +1,5 @@
+# Copie este arquivo para "local.properties" (que NÃO deve ir para o Git)
+# e preencha com os dados do seu projeto Supabase:
+# Supabase > Project Settings > API
+SUPABASE_URL=https://SEU-PROJETO.supabase.co
+SUPABASE_ANON_KEY=SUA-CHAVE-ANON-PUBLIC
